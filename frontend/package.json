@@ -40,7 +40,7 @@
     "happy-dom": "^21.0.4",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
-    "typescript": "5.8.2",
+    "typescript": "7.1.2",
     "vue-tsc": "3.4.5"
   },
   "overrides": {
